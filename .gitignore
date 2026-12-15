@@ -1,0 +1,16 @@
+/dist/
+/build/
+/.gradle/
+/.idea/
+/.vscode/
+/.superpowers/
+*.apk
+*.idsig
+*.aab
+*.keystore
+*.jks
+*.p12
+*.key
+*.pem
+local.properties
+*.log

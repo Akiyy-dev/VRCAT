@@ -1,0 +1,14 @@
+<resources>
+    <!-- Android 14 shortService flag, for building with older SDK resource tables. -->
+    <integer name="probe_service_type">2048</integer>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">#F2F6F7</item>
+        <item name="android:statusBarColor">#F2F6F7</item>
+        <item name="android:navigationBarColor">#F2F6F7</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:colorAccent">#006C65</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+</resources>

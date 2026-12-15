@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="dev.akiyy.vrcat" android:versionCode="2" android:versionName="0.2.0">
+    <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="35" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION" />
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <uses-feature android:name="android.hardware.microphone" android:required="false" />
+    <queries>
+        <package android:name="com.vrchat.mobile.playstore" />
+    </queries>
+    <application android:label="VRCAT" android:icon="@drawable/ic_launcher"
+        android:allowBackup="false" android:usesCleartextTraffic="false"
+        android:theme="@style/AppTheme">
+        <activity android:name=".MainActivity" android:exported="true" android:launchMode="singleTop">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <!-- ServiceInfo.FOREGROUND_SERVICE_TYPE_SHORT_SERVICE on Android 14+ -->
+        <service android:name=".ProbeService" android:exported="false"
+            android:foregroundServiceType="@integer/probe_service_type" />
+        <service android:name=".ListenService" android:exported="false"
+            android:foregroundServiceType="mediaProjection" />
+        <service android:name=".FishingService" android:exported="false"
+            android:foregroundServiceType="mediaProjection" />
+    </application>
+</manifest>
